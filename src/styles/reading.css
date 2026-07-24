@@ -1,0 +1,319 @@
+/* =========================================================================
+   Sidereus Nuncius — reading surface
+   Three voices, never confused. The distinction is carried by typeface.
+   ========================================================================= */
+
+:root {
+  /* --- Palette: cool paper, moonlight rather than candlelight --- */
+  --paper: #f1f1ee; /* page ground */
+  --ink: #1c1e22; /* Galileo's text (blue-black) */
+  --editorial: #5a6068; /* editorial voice */
+  --rule: #d4d6d1; /* hairlines, note affordances */
+  --paper-raised: #e9eae6; /* figure frame, faint fills */
+
+  /* --- The three voices, wired as swappable custom properties --- */
+  --font-body: "Literata Variable", Georgia, "Times New Roman", serif;
+  /* Swap the line above for the one below on a phone to judge EB Garamond:
+     --font-body: "EB Garamond Variable", Georgia, serif; */
+  --font-editorial: "Atkinson Hyperlegible", system-ui, -apple-system, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+
+  /* --- Type scale --- */
+  --step-body: clamp(1.05rem, 0.98rem + 0.4vw, 1.25rem);
+  --leading-body: 1.65;
+  --measure: 40rem; /* ~64ch at the body size */
+
+  /* --- Rhythm --- */
+  --space-paragraph: 1.15em;
+  --gutter: 1.35rem;
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #12151a; /* ground, not pure black */
+    --ink: #c9ccd1; /* text, not pure white */
+    --editorial: #8b929b;
+    --rule: #2a2f37;
+    --paper-raised: #1a1e25;
+  }
+}
+
+/* ------------------------------------------------------------------ reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%; /* no reflow-zoom on rotate */
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--step-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden; /* belt-and-braces: never a horizontal scrollbar */
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* -------------------------------------------------------------- the voices */
+.galileo {
+  font-family: var(--font-body);
+  color: var(--ink);
+}
+
+.editorial {
+  font-family: var(--font-editorial);
+  color: var(--editorial);
+}
+
+.data {
+  font-family: var(--font-data);
+  font-feature-settings: "tnum" 1; /* tabular numerals on */
+}
+
+/* ------------------------------------------------------------ progress rail */
+.progress {
+  position: fixed;
+  inset: 0 0 auto 0;
+  height: 2px;
+  background: transparent;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.progress__fill {
+  height: 100%;
+  background: var(--rule);
+  transform-origin: left center;
+  transform: scaleX(0);
+  transition: transform 90ms linear;
+}
+
+/* -------------------------------------------------------------- the layout */
+.reader {
+  padding:
+    clamp(2.5rem, 8vw, 5rem)
+    max(var(--gutter), env(safe-area-inset-right))
+    6rem
+    max(var(--gutter), env(safe-area-inset-left));
+}
+
+.reading {
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+/* Section header — editorial voice, unmistakably not-1610 */
+.reading__header {
+  margin-bottom: 2.5rem;
+}
+
+.reading__work {
+  margin: 0 0 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.reading__heading {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(1.5rem, 1.2rem + 1.6vw, 2.1rem);
+  line-height: 1.2;
+  color: var(--ink); /* the heading is editorial in FACE, ink in weight */
+  text-wrap: balance;
+}
+
+.reading__footer {
+  margin-top: 3rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.82rem;
+}
+
+.reading__footer p {
+  margin: 0;
+}
+
+/* --------------------------------------------------------------- the blocks */
+.block {
+  position: relative;
+}
+
+.block--paragraph .galileo {
+  margin: 0 0 var(--space-paragraph);
+  /* Ragged right — no justification without proper hyphenation */
+  text-align: left;
+  text-wrap: pretty;
+  hanging-punctuation: first;
+}
+
+/* ------------------------------------------------------------- the figure */
+.block--figure {
+  margin: 2.5rem 0 2.75rem;
+}
+
+.figure__frame {
+  background: var(--paper-raised);
+  border: 1px solid var(--rule);
+  border-radius: 2px;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+}
+
+.figure__image {
+  display: block;
+  width: 100%;
+  border-radius: 1px;
+}
+
+.figure__caption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.figure__credit {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.78rem;
+  opacity: 0.75;
+}
+
+/* --------------------------------------------------------- note affordance */
+.block__overlay {
+  /* Mobile default: the note lives in flow, beneath the paragraph. */
+  margin: -0.35rem 0 var(--space-paragraph);
+}
+
+.note {
+  font-family: var(--font-editorial);
+}
+
+.note__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.15rem 0;
+  background: none;
+  border: 0;
+  color: var(--editorial);
+  font: inherit;
+  font-size: 0.82rem;
+  cursor: pointer;
+}
+
+.note__mark {
+  width: 0.62rem;
+  height: 0.62rem;
+  border: 1.5px solid var(--editorial);
+  border-radius: 50%;
+  flex: none;
+  transition: background-color 120ms ease, transform 120ms ease;
+}
+
+.note__toggle[aria-expanded="true"] .note__mark {
+  background: var(--editorial);
+}
+
+.note__label {
+  letter-spacing: 0.02em;
+}
+
+.note__body {
+  margin-top: 0.6rem;
+  padding: 0.75rem 0.9rem;
+  border-left: 2px solid var(--rule);
+  background: var(--paper-raised);
+  color: var(--editorial);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  border-radius: 0 2px 2px 0;
+}
+
+.note__body[hidden] {
+  display: none;
+}
+
+/* The one teaching moment: a gentle, brief emphasis on first reveal */
+@keyframes note-teach-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.25rem);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.note[data-teaching] .note__body {
+  animation: note-teach-in 320ms ease both;
+}
+
+.note[data-teaching] .note__mark {
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--rule) 60%, transparent);
+}
+
+/* ---------------------------------------------- desktop: notes in the margin */
+@media (min-width: 60rem) {
+  .reader {
+    padding-right: var(--gutter);
+  }
+
+  /* Centre the text-plus-notes group: measure (40) + gap (2) + notes (15). */
+  .reading {
+    margin-left: max(var(--gutter), calc((100vw - 57rem) / 2));
+    margin-right: 0;
+  }
+
+  .block__overlay {
+    position: absolute;
+    top: 0;
+    left: calc(100% + 2rem);
+    width: 15rem;
+    margin: 0;
+  }
+
+  .note__body {
+    margin-top: 0.5rem;
+    background: none;
+    border-left: 2px solid var(--rule);
+    padding: 0.35rem 0 0.35rem 0.85rem;
+    font-size: 0.88rem;
+  }
+}
+
+/* --------------------------------------------------------------- a11y focus */
+:where(a, button):focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* ------------------------------------------------------- reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}

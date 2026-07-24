@@ -1,0 +1,1 @@
+{"root":["./src/fonts.ts","./src/main.tsx","./src/annotations/noteaffordance.tsx","./src/annotations/annotations.ts","./src/content/section.ts","./src/reader/progressrail.tsx","./src/reader/reader.tsx","./src/render/textrenderer.tsx","./src/types/annotation.ts","./src/types/content.ts"],"version":"5.9.3"}

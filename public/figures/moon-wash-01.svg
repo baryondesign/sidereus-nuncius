@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Placeholder moon wash drawing">
+  <defs>
+    <radialGradient id="lit" cx="38%" cy="40%" r="75%">
+      <stop offset="0%" stop-color="#eef1f4"/>
+      <stop offset="62%" stop-color="#d9dde1"/>
+      <stop offset="100%" stop-color="#b9bfc6"/>
+    </radialGradient>
+    <radialGradient id="dark" cx="70%" cy="52%" r="70%">
+      <stop offset="0%" stop-color="#2a2f36"/>
+      <stop offset="100%" stop-color="#171b21"/>
+    </radialGradient>
+    <clipPath id="disc">
+      <circle cx="400" cy="400" r="320"/>
+    </clipPath>
+  </defs>
+
+  <rect width="800" height="800" fill="#e6e9ec"/>
+
+  <g clip-path="url(#disc)">
+    <!-- lit hemisphere -->
+    <rect x="60" y="80" width="680" height="640" fill="url(#lit)"/>
+    <!-- shadow, bounded by an irregular, wavy terminator -->
+    <path fill="url(#dark)" d="M430 80
+      C 470 170, 372 236, 452 320
+      C 512 384, 402 452, 470 528
+      C 520 588, 430 648, 476 720
+      L 740 720 L 740 80 Z"/>
+
+    <!-- great, ancient spots: even, uniform, on the lit side -->
+    <ellipse cx="250" cy="330" rx="70" ry="52" fill="#c3c8cd" opacity="0.7"/>
+    <ellipse cx="330" cy="470" rx="52" ry="40" fill="#c3c8cd" opacity="0.6"/>
+    <ellipse cx="205" cy="470" rx="30" ry="24" fill="#c3c8cd" opacity="0.5"/>
+
+    <!-- the round central cavity, walled by lofty peaks -->
+    <circle cx="392" cy="404" r="46" fill="none" stroke="#aeb4ba" stroke-width="3" opacity="0.7"/>
+    <path d="M392 358 a46 46 0 0 1 34 74" fill="none" stroke="#f0f2f4" stroke-width="4" opacity="0.8"/>
+
+    <!-- small spots: dark toward the Sun, bright rim away from it -->
+    <g opacity="0.85">
+      <circle cx="300" cy="250" r="9" fill="#8f959b"/>
+      <circle cx="303" cy="247" r="9" fill="none" stroke="#f2f4f6" stroke-width="2"/>
+      <circle cx="360" cy="300" r="7" fill="#8f959b"/>
+      <circle cx="362" cy="298" r="7" fill="none" stroke="#f2f4f6" stroke-width="2"/>
+      <circle cx="250" cy="560" r="8" fill="#8f959b"/>
+      <circle cx="252" cy="558" r="8" fill="none" stroke="#f2f4f6" stroke-width="2"/>
+    </g>
+
+    <!-- detached bright points within the darkened portion -->
+    <g fill="#dfe3e7">
+      <circle cx="520" cy="300" r="5"/>
+      <circle cx="560" cy="360" r="4"/>
+      <circle cx="500" cy="470" r="6"/>
+      <circle cx="560" cy="540" r="4"/>
+      <circle cx="470" cy="200" r="3"/>
+    </g>
+  </g>
+
+  <circle cx="400" cy="400" r="320" fill="none" stroke="#aeb4ba" stroke-width="2"/>
+
+  <text x="400" y="770" text-anchor="middle"
+        font-family="'Atkinson Hyperlegible', system-ui, sans-serif"
+        font-size="20" letter-spacing="3" fill="#9aa0a6">PLACEHOLDER</text>
+</svg>

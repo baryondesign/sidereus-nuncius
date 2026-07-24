@@ -1,0 +1,209 @@
+{
+  "workId": "sn",
+  "section": {
+    "id": "sn.moon",
+    "heading": "What the Moon looks like through the telescope",
+    "headingIsEditorial": true,
+    "blocks": [
+      {
+        "id": "sn.moon.b001",
+        "seq": 100,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b001.s01",
+            "text": "Now let me review the observations made by me during the two months just past, again inviting the attention of all who are eager for true philosophy to the beginnings which led to the sight of most important phenomena."
+          }
+        ]
+      },
+      {
+        "id": "sn.moon.b002",
+        "seq": 200,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b002.s01",
+            "text": "Let me speak first of the surface of the Moon, which is turned towards us."
+          },
+          {
+            "id": "sn.moon.b002.s02",
+            "text": "For the sake of being understood more easily, I distinguish two parts in it, which I call respectively the brighter and the darker."
+          },
+          {
+            "id": "sn.moon.b002.s03",
+            "text": "The brighter part seems to surround and pervade the whole hemisphere; but the darker part, like a sort of cloud, discolours the Moon’s surface and makes it appear covered with spots."
+          },
+          {
+            "id": "sn.moon.b002.s04",
+            "text": "Now these spots, as they are somewhat dark and of considerable size, are plain to every one, and every age has seen them, wherefore I shall call them great or ancient spots, to distinguish them from other spots, smaller in size, but so thickly scattered that they sprinkle the whole surface of the Moon, but especially the brighter portion of it."
+          },
+          {
+            "id": "sn.moon.b002.s05",
+            "text": "These spots have never been observed by any one before me; and from my observations of them, often repeated, I have been led to that opinion which I have expressed, namely, that I feel sure that the surface of the Moon is not perfectly smooth, free from inequalities and exactly spherical, as a large school of philosophers considers with regard to the Moon and the other heavenly bodies, but that, on the contrary, it is full of inequalities, uneven, full of hollows and protuberances, just like the surface of the Earth itself, which is varied everywhere by lofty mountains and deep valleys."
+          }
+        ]
+      },
+      {
+        "id": "sn.moon.b003",
+        "seq": 300,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b003.s01",
+            "text": "The appearances from which we may gather these conclusions are of the following nature:—On the fourth or fifth day after new-moon, when the Moon presents itself to us with bright horns, the boundary which divides the part in shadow from the enlightened part does not extend continuously in an ellipse, as would happen in the case of a perfectly spherical body, but it is marked out by an irregular, uneven, and very wavy line, as represented in the figure given, for several bright excrescences, as they may be called, extend beyond the boundary of light and shadow into the dark part, and on the other hand pieces of shadow encroach upon the light:—nay, even a great quantity of small blackish spots, altogether separated from the dark part, sprinkle everywhere almost the whole space which is at the time flooded with the Sun’s light, with the exception of that part alone which is occupied by the great and ancient spots."
+          },
+          {
+            "id": "sn.moon.b003.s02",
+            "text": "I have noticed that the small spots just mentioned have this common characteristic always and in every case, that they have the dark part towards the Sun’s position, and on the side away from the Sun they have brighter boundaries, as if they were crowned with shining summits."
+          },
+          {
+            "id": "sn.moon.b003.s03",
+            "text": "Now we have an appearance quite similar on the Earth about sunrise, when we behold the valleys, not yet flooded with light, but the mountains surrounding them on the side opposite to the Sun already ablaze with the splendour of his beams; and just as the shadows in the hollows of the Earth diminish in size as the Sun rises higher, so also these spots on the Moon lose their blackness as the illuminated part grows larger and larger."
+          },
+          {
+            "id": "sn.moon.b003.s04",
+            "text": "Again, not only are the boundaries of light and shadow in the Moon seen to be uneven and sinuous, but—and this produces still greater astonishment—there appear very many bright points within the darkened portion of the Moon, altogether divided and broken off from the illuminated tract, and separated from it by no inconsiderable interval, which, after a little while, gradually increase in size and brightness, and after an hour or two become joined on to the rest of the bright portion, now become somewhat larger; but in the meantime others, one here and another there, shooting up as if growing, are lighted up within the shaded portion, increase in size, and at last are linked on to the same luminous surface, now still more extended."
+          },
+          {
+            "id": "sn.moon.b003.s05",
+            "text": "An example of this is given in the same figure."
+          },
+          {
+            "id": "sn.moon.b003.s06",
+            "text": "Now, is it not the case on the Earth before sunrise, that while the level plain is still in shadow, the peaks of the most lofty mountains are illuminated by the Sun’s rays?"
+          },
+          {
+            "id": "sn.moon.b003.s07",
+            "text": "After a little while does not the light spread further, while the middle and larger parts of those mountains are becoming illuminated; and at length, when the Sun has risen, do not the illuminated parts of the plains and hills join together?"
+          },
+          {
+            "id": "sn.moon.b003.s08",
+            "text": "The grandeur, however, of such prominences and depressions in the Moon seems to surpass both in magnitude and extent the ruggedness of the Earth’s surface, as I shall hereafter show."
+          },
+          {
+            "id": "sn.moon.b003.s09",
+            "text": "And here I cannot refrain from mentioning what a remarkable spectacle I observed while the Moon was rapidly approaching her first quarter, a representation of which is given in the same illustration, placed opposite page 16."
+          },
+          {
+            "id": "sn.moon.b003.s10",
+            "text": "A protuberance of the shadow, of great size, indented the illuminated part in the neighbourhood of the lower cusp; and when I had observed this indentation longer, and had seen that it was dark throughout, at length, after about two hours, a bright peak began to arise a little below the middle of the depression; this by degrees increased, and presented a triangular shape, but was as yet quite detached and separated from the illuminated surface."
+          },
+          {
+            "id": "sn.moon.b003.s11",
+            "text": "Soon around it three other small points began to shine, until, when the Moon was just about to set, that triangular figure, having now extended and widened, began to be connected with the rest of the illuminated part, and, still girt with the three bright peaks already mentioned, suddenly burst into the indentation of shadow like a vast promontory of light."
+          }
+        ]
+      },
+      {
+        "id": "sn.moon.b004",
+        "seq": 400,
+        "type": "figure",
+        "asset": "/figures/moon-wash-01.svg",
+        "caption": "The waxing Moon a few days after new moon: the ragged terminator, and points of light detached in the dark — the observation Galileo reads as sunrise on mountains.",
+        "credit": "Placeholder — pending public-domain scan.",
+        "alt": "A wash drawing of the crescent Moon with an uneven line dividing light from shadow and scattered bright points inside the dark region."
+      },
+      {
+        "id": "sn.moon.b005",
+        "seq": 500,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b005.s01",
+            "text": "At the ends of the upper and lower cusps also certain bright points, quite away from the rest of the bright part, began to rise out of the shadow, as is seen depicted in the same illustration."
+          }
+        ]
+      },
+      {
+        "id": "sn.moon.b006",
+        "seq": 600,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b006.s01",
+            "text": "In both horns also, but especially in the lower one, there was a great quantity of dark spots, of which those which are nearer the boundary of light and shadow appear larger and darker, but those which are more remote less dark and more indistinct."
+          },
+          {
+            "id": "sn.moon.b006.s02",
+            "text": "In all cases, however, just as I have mentioned before, the dark portion of the spot faces the position of the Sun’s illumination, and a brighter edge surrounds the darkened spot on the side away from the Sun, and towards the region of the Moon in shadow."
+          },
+          {
+            "id": "sn.moon.b006.s03",
+            "text": "This part of the surface of the Moon, where it is marked with spots like a peacock’s tail with its azure eyes, is rendered like those glass vases which, through being plunged while still hot from the kiln into cold water, acquire a crackled and wavy surface, from which circumstance they are commonly called frosted glasses."
+          },
+          {
+            "id": "sn.moon.b006.s04",
+            "text": "Now the great spots of the Moon observed at the same time are not seen to be at all similarly broken, or full of depressions and prominences, but rather to be even and uniform; for only here and there some spaces, rather brighter than the rest, crop up; so that if any one wishes to revive the old opinion of the Pythagoreans, that the Moon is another Earth, so to say, the brighter portion may very fitly represent the surface of the land, and the darker the expanse of water."
+          },
+          {
+            "id": "sn.moon.b006.s05",
+            "text": "Indeed, I have never doubted that if the sphere of the Earth were seen from a distance, when flooded with the Sun’s rays, that part of the surface which is land would present itself to view as brighter, and that which is water as darker in comparison."
+          },
+          {
+            "id": "sn.moon.b006.s06",
+            "text": "Moreover, the great spots in the Moon are seen to be more depressed than the brighter tracts; for in the Moon, both when crescent and when waning, on the boundary between the light and shadow, which projects in some places round the great spots, the adjacent regions are always brighter, as I have noticed in drawing my illustrations, and the edges of the spots referred to are not only more depressed than the brighter parts, but are more even, and are not broken by ridges or ruggednesses."
+          },
+          {
+            "id": "sn.moon.b006.s07",
+            "text": "But the brighter part stands out most near the spots, so that both before the first quarter and about the third quarter also, around a certain spot in the upper part of the figure, that is, occupying the northern region of the Moon, some vast prominences on the upper and lower sides of it rise to an enormous elevation, as the illustrations show."
+          },
+          {
+            "id": "sn.moon.b006.s08",
+            "text": "This same spot before the third quarter is seen to be walled round with boundaries of a deeper shade, which just like very lofty mountain summits appear darker on the side away from the Sun, and brighter on the side where they face the Sun; but in the case of the cavities the opposite happens, for the part of them away from the Sun appears brilliant, and that part which lies nearer to the Sun dark and in shadow."
+          },
+          {
+            "id": "sn.moon.b006.s09",
+            "text": "After a time, when the enlightened portion of the Moon’s surface has diminished in size, as soon as the whole or nearly so of the spot already mentioned is covered with shadow, the brighter ridges of the mountains mount high above the shade."
+          },
+          {
+            "id": "sn.moon.b006.s10",
+            "text": "These two appearances are shown in the illustrations which are given."
+          }
+        ]
+      },
+      {
+        "id": "sn.moon.b007",
+        "seq": 700,
+        "type": "paragraph",
+        "sentences": [
+          {
+            "id": "sn.moon.b007.s01",
+            "text": "There is one other point which I must on no account forget, which I have noticed and rather wondered at."
+          },
+          {
+            "id": "sn.moon.b007.s02",
+            "text": "It is this:—The middle of the Moon, as it seems, is occupied by a certain cavity larger than all the rest, and in shape perfectly round."
+          },
+          {
+            "id": "sn.moon.b007.s03",
+            "text": "I have looked at this depression near both the first and third quarters, and I have represented it as well as I can in the second illustration already given."
+          },
+          {
+            "id": "sn.moon.b007.s04",
+            "text": "It produces the same appearance as to effects of light and shade as a tract like Bohemia would produce on the Earth, if it were shut in on all sides by very lofty mountains arranged on the circumference of a perfect circle; for the tract in the Moon is walled in with peaks of such enormous height that the furthest side adjacent to the dark portion of the Moon is seen bathed in sunlight before the boundary between light and shade reaches half-way across the circular space."
+          },
+          {
+            "id": "sn.moon.b007.s05",
+            "text": "But according to the characteristic property of the rest of the spots, the shaded portion of this too faces the Sun, and the bright part is towards the dark side of the Moon, which for the third time I advise to be carefully noticed as a most solid proof of the ruggednesses and unevennesses spread over the whole of the bright region of the Moon."
+          },
+          {
+            "id": "sn.moon.b007.s06",
+            "text": "Of these spots, moreover, the darkest are always those which are near to the boundary-line between the light and the shadow, but those further off appear both smaller in size and less decidedly dark; so that at length, when the Moon at opposition becomes full, the darkness of the cavities differs from the brightness of the prominences with a subdued and very slight difference."
+          }
+        ]
+      }
+    ]
+  },
+  "sourceRefs": [
+    {
+      "blockId": "sn.moon.b001",
+      "edition": "1610-venice",
+      "page": "[PENDING]"
+    },
+    {
+      "blockId": "sn.moon.b004",
+      "edition": "1610-venice",
+      "page": "[PENDING]"
+    }
+  ]
+}
